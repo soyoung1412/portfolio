@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>imsoyoung.com</title>
+<meta name="description" content="Seoyeong Beck — designer with a background in fine arts.">
+<link rel="icon" id="favicon" href="images/avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&family=Caveat:wght@600&family=Gaegu:wght@700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=29">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#home">
+    <span class="avatar" data-pixel></span>
+    <span class="brand-name">Seoyeong Beck</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#work" class="active">Work</a>
+    <a href="#about">About</a>
+    <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+  </nav>
+</header>
+
+<nav class="dots" aria-label="Sections">
+  <a href="#home" aria-label="Home"></a>
+  <a href="#work" aria-label="Work"></a>
+  <a href="#about" aria-label="About"></a>
+  <a href="#contact" aria-label="Contact"></a>
+</nav>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>
+        <span class="hi">Welcome to</span>
+        <span class="welcome">Seoyeong<span class="apos">'</span>s<br>manga cafe</span>
+      </h1>
+      <p>With a background in fine arts and a deep desire to help others, I want to use my visual eye to design things that make people’s lives better.</p>
+      <a class="scroll" href="#work">scroll to see my work <span class="arrow">↓</span></a>
+    </div>
+    <div class="hero-photo">
+      <!-- Manga café: the top shelf holds the books (data-open opens a window),
+           my manga café photo of the booths sits underneath. Plain filler books are added by script.js. -->
+      <div class="cafe" id="cafe">
+        <div class="scene">
+          <div class="shelf">
+            <div class="row">
+              <button class="book" data-open="art" style="--c:#E60023"><b>ART BOOK</b><i>vol.1</i></button>
+              <button class="book" data-open="japan" style="--c:#fbf7f2;--t:#E60023"><b>JAPAN VIBES</b><i>vol.2</i></button>
+              <button class="book" data-open="about" style="--c:#E60023"><b>ABOUT ME</b><i>vol.3</i></button>
+              <button class="book" data-open="resume" style="--c:#fbf7f2;--t:#E60023"><b>RESUME</b><i>vol.4</i></button>
+              <button class="book" data-open="contact" style="--c:#E60023"><b>SAY HI</b><i>vol.5</i></button>
+            </div>
+          </div>
+
+          <img class="booth" src="images/manga-cafe.jpg" alt="A manga café with wooden ladders up to cozy nap booths and shelves of manga">
+        </div>
+        <p class="cafe-hint">✿ pull out a book about me</p>
+        <button class="radio" id="radioBtn" aria-controls="player" aria-expanded="false"><span class="eq"><i></i><i></i><i></i></span>café radio</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Windows that open from the books -->
+  <dialog class="win" id="win">
+    <button class="win-close" id="winClose" aria-label="Close book">×</button>
+    <div class="cover" id="winBody"></div>
+  </dialog>
+
+  <!-- Art book: each <section class="fpage"> is one page you can flip to -->
+  <template id="w-art">
+    <section class="fpage title-page">
+      <span class="vol">VOL.1</span>
+      <p class="book-title">ART BOOK</p>
+      <span class="avatar"></span>
+      <p class="by">by Seoyeong Beck</p>
+      <ol class="contents">
+        <li><span>My love for the community</span><i>p.2</i></li>
+        <li><span>Graphic design</span><i>p.3</i></li>
+        <li><span>High school art</span><i>p.5</i></li>
+        <li><span>Photos + colorgrading</span><i>p.10</i></li>
+      </ol>
+      <p class="flip-hint">click a page edge or use ← → to flip</p>
+    </section>
+    <section class="fpage">
+      <h4>My love for the community ♡</h4>
+      <p>Little portraits I drew for my friends.</p>
+      <div class="fb-grid g4">
+        <figure><img src="images/friends/f1.jpg" alt="Drawing of Phoebe Kim in a red sweater" loading="lazy"></figure>
+        <figure><img src="images/friends/f2.jpg" alt="Drawing of Noah Lin holding a photo envelope" loading="lazy"></figure>
+        <figure><img src="images/friends/f3.jpg" alt="Drawing of Ryan Chen taking a mirror selfie" loading="lazy"></figure>
+        <figure><img src="images/friends/f4.jpg" alt="Drawing of Micah Lai laughing" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <h4>Graphic design</h4>
+      <p>I designed for student led films, student businesses, for church, and for friends for fun.</p>
+      <span class="label">student films</span>
+      <div class="fb-grid">
+        <figure><img src="images/design/d10.jpg" alt="Zebra screening poster for Kiplinger Theatre" loading="lazy"></figure>
+        <figure><img src="images/design/d6.jpg" alt="Inertia film poster with a cake" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <span class="label">for friends, for fun</span>
+      <div class="fb-grid">
+        <figure><img src="images/design/d4.jpg" alt="It’s never too late poster" loading="lazy"></figure>
+        <figure><img src="images/design/d9.jpg" alt="New York Knicks poster" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <h4>High school art</h4>
+      <p>Some art I did for fun in high school.</p>
+      <div class="fb-grid">
+        <figure><img src="images/hs/h3.jpg" alt="Painting of a person with crushed cans in their hair" loading="lazy"></figure>
+        <figure><img src="images/hs/h4.jpg" alt="Painting of two people sitting at a sunset window" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid stack">
+        <figure><img src="images/hs/h1.jpg" alt="Painting of a leaping fish in a room full of objects" loading="lazy"></figure>
+        <figure><img src="images/hs/h2.jpg" alt="Pencil drawing of two dolls seen from below" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid stack">
+        <figure><img src="images/hs/h5.jpg" alt="Watercolour still life with a plaster bust and a clamp" loading="lazy"></figure>
+        <figure><img src="images/hs/h9.jpg" alt="Pen drawing of a girl surrounded by tangled objects" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid stack">
+        <figure><img src="images/hs/h10.jpg" alt="Digital painting of someone in a cap by a car" loading="lazy"></figure>
+        <figure><img src="images/hs/h7.jpg" alt="Digital painting of a couple by a pond" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid">
+        <figure><img src="images/hs/h6.jpg" alt="Collage of hands holding a colourful plastic bag" loading="lazy"></figure>
+        <figure><img src="images/hs/h8.jpg" alt="Collage of a figure in wave-patterned fabric on a bridge" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <h4>Photos + colorgrading</h4>
+      <p>I take photos for my church ministry and colorgrade them.</p>
+      <div class="fb-grid stack">
+        <figure><img src="images/photos/p1.jpg" alt="Film set with balloons and an Oh Baby banner" loading="lazy"></figure>
+        <figure><img src="images/photos/p4.jpg" alt="Group in white dresses hugging outside a stone building" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid stack">
+        <figure><img src="images/photos/p2.jpg" alt="Three friends biting dandelions under a cherry tree" loading="lazy"></figure>
+        <figure><img src="images/photos/p3.jpg" alt="Singing into a microphone in warm window light" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid stack">
+        <figure><img src="images/photos/p5.jpg" alt="Smiling with a peace sign at a party" loading="lazy"></figure>
+        <figure><img src="images/photos/p6.jpg" alt="Lighting sparklers on a birthday cake" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage end-page">
+      <span class="avatar"></span>
+      <p class="by">the end ♡</p>
+      <p>More pages coming soon.</p>
+    </section>
+  </template>
+  <!-- Full-size photo viewer for the Japan wall -->
+  <dialog class="lb" id="lb" aria-label="Photo viewer">
+    <img id="lbImg" alt="">
+    <button class="lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+    <button class="lb-next" id="lbNext" aria-label="Next photo">›</button>
+    <button class="lb-close" id="lbClose" aria-label="Close photo">×</button>
+    <span class="lb-count" id="lbCount"></span>
+  </dialog>
+
+  <!-- Japan vibes: a polaroid book. Each <section class="fpage"> is one page (4 polaroids). -->
+  <template id="w-japan">
+    <section class="fpage title-page">
+      <h3>My aesthetic is Japan, manga cafes, pony tails, seaside town, yakisoba, and all cute things!</h3>
+      <div class="fb-grid pola one full">
+        <figure><img src="images/japan/j28.jpg?v=3" alt="Selfie in front of a temple sign in Japan" loading="lazy"></figure>
+      </div>
+      <p class="flip-hint">click a page edge, swipe, or use ← → to flip</p>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid pola">
+        <figure><img src="images/japan/j18.jpg" alt="Taking a photo of a giant anime billboard in Shibuya" loading="lazy"></figure>
+        <figure><img src="images/japan/j29.jpg" alt="Melon and cherry cream sodas topped with ice cream" loading="lazy"></figure>
+        <figure><img src="images/japan/j3.jpg" alt="Me peeking at a cherry blossom vending machine" loading="lazy"></figure>
+        <figure><img src="images/japan/j5.jpg" alt="Walking along a seaside road with the ocean behind" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid pola">
+        <figure><img src="images/japan/j20.jpg" alt="Sitting on a blue seawall by the sea, looking away" loading="lazy"></figure>
+        <figure><img src="images/japan/j6.jpg" alt="A shelf full of Doraemon manga and plushies" loading="lazy"></figure>
+        <figure><img src="images/japan/j30.jpg" alt="Pink cream soda with frosted cakes on a silver tray" loading="lazy"></figure>
+        <figure><img src="images/japan/j19.jpg" alt="Anime figures lined up in a manga café window" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid pola">
+        <figure><img src="images/japan/j7.jpg" alt="In front of a little gyoza shop" loading="lazy"></figure>
+        <figure><img src="images/japan/j31.jpg" alt="Reading manga under spring trees" loading="lazy"></figure>
+        <figure><img src="images/japan/j23.jpg" alt="Okonomiyaki and yakisoba with fried eggs on a hot plate" loading="lazy"></figure>
+        <figure><img src="images/japan/j21.jpg" alt="Heart-shaped tea cup with a little figure on the teapot" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid pola">
+        <figure><img src="images/japan/j26.jpg" alt="Matcha and milk tea boba at night" loading="lazy"></figure>
+        <figure><img src="images/japan/j9.jpg" alt="Hugging a teddy bear surrounded by giant teddy bears" loading="lazy"></figure>
+        <figure><img src="images/japan/j15.jpg" alt="Crouching in yellow flowers with pigtails" loading="lazy"></figure>
+        <figure><img src="images/japan/j34.jpg" alt="Karaoke room with lyrics on the screen" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid pola">
+        <figure><img src="images/japan/j14.jpg" alt="Posing like a cat with braided cat ears" loading="lazy"></figure>
+        <figure><img src="images/japan/j32.jpg" alt="A leafy tree in front of a ramen shop at night" loading="lazy"></figure>
+        <figure><img src="images/japan/j2.jpg" alt="Petting a fluffy pomeranian on a walk" loading="lazy"></figure>
+        <figure><img src="images/japan/j10.jpg" alt="Sitting on stone steps at night" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid pola pair">
+        <figure><img src="images/japan/j27.jpg" alt="Two friends in school uniforms with a teddy bear charm" loading="lazy"></figure>
+        <figure><img src="images/japan/j33.jpg" alt="Sparklers by the river at night" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="fpage">
+      <div class="fb-grid pola one solo">
+        <figure><img src="images/japan/j17.jpg" alt="Manga café with nap booths and shelves of manga" loading="lazy"></figure>
+      </div>
+    </section>
+  </template>
+  <template id="w-resume">
+    <h3>Resume</h3>
+    <p>Skills, experience and education, all in one page.</p>
+    <a class="win-link" href="resume.pdf" target="_blank" rel="noopener">open my resume ↗</a>
+  </template>
+  <template id="w-about">
+    <section class="fpage title-page about-cover">
+      <span class="vol">VOL.3</span>
+      <div class="fb-grid pola sea">
+        <figure><img src="images/about/me2.jpg" alt="Seoyeong by the sea in front of a green wall"></figure>
+      </div>
+      <p class="by">Seoyeong Beck</p>
+    </section>
+    <section class="fpage about-story">
+      <h4>I love art. But why not art major?</h4>
+      <p>When I made art, I was only thinking about myself.</p>
+      <p>In college, I realized that a humble mindset means wanting to learn, and wanting to use my abilities to help others. So I challenged myself to step into a world I didn't know yet. <mark>Design keeps me curious</mark>, keeps me learning, and <mark>shifts my focus from myself to the people</mark> I'm designing for.</p>
+      <p>Today, I'm an <mark>Information Science major</mark> with a concentration in <mark>UX Design</mark> and a minor in <mark>Cognitive Science</mark> at Cornell University. I also design for CampusCares, a platform that connects the Cornell community with service opportunities.</p>
+    </section>
+  </template>
+  <template id="w-contact">
+    <h3>Say hi!</h3>
+    <p>Grab a cup and let’s chat ♡</p>
+    <a class="win-link" href="mailto:you@example.com">you@example.com</a>
+  </template>
+
+  <section id="work" class="section">
+    <h2>Selected work</h2>
+    <div class="cards">
+      <!-- Replace each card with a real project: title, one line, and an image in images/ -->
+      <a class="card" href="#">
+        <div class="thumb t1">Project 1</div>
+        <h3>Project title</h3>
+        <p>One sentence about what you made and who it helped.</p>
+        <span class="tag">UX · Research</span>
+      </a>
+      <a class="card" href="#">
+        <div class="thumb t2">Project 2</div>
+        <h3>Project title</h3>
+        <p>One sentence about what you made and who it helped.</p>
+        <span class="tag">Visual design</span>
+      </a>
+      <a class="card" href="#">
+        <div class="thumb t3">Project 3</div>
+        <h3>Project title</h3>
+        <p>One sentence about what you made and who it helped.</p>
+        <span class="tag">Fine art</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <h2>About me</h2>
+    <div class="about-grid">
+      <figure class="about-photo"><img src="images/about/me2.jpg" alt="Me by the sea in front of a green wall"></figure>
+      <div class="about-text">
+        <p><b>I love art. But why not art major?</b> When I made art, I was only thinking about myself.</p>
+        <p>In college, I realized that a humble mindset means wanting to learn, and wanting to use my abilities to help others. So I challenged myself to step into a world I didn't know yet. <mark>Design keeps me curious</mark>, keeps me learning, and <mark>shifts my focus from myself to the people</mark> I'm designing for.</p>
+        <p>Today, I'm an <mark>Information Science major</mark> with a concentration in <mark>UX Design</mark> and a minor in <mark>Cognitive Science</mark> at Cornell University. I also design for CampusCares, a platform that connects the Cornell community with service opportunities.</p>
+      </div>
+      <ul class="facts">
+        <li><span>Studying</span>Information Science, UX Design concentration · Cornell University</li>
+        <li><span>Minor</span>Cognitive Science</li>
+        <li><span>Designing for</span>CampusCares</li>
+        <li><span>Loves</span>Manga cafés ♡</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2>Say hi!</h2>
+    <p>I’d love to hear from you.</p>
+    <a class="btn" href="mailto:you@example.com">you@example.com</a>
+  </section>
+</main>
+
+<!-- Café radio: Spotify player that stays in the corner while you browse.
+     To change the playlist, swap the playlist id in data-src. -->
+<div class="player" id="player" hidden>
+  <div class="player-bar">
+    <span>♫ now playing at the café</span>
+    <button id="playerHide" aria-label="Hide player">–</button>
+  </div>
+  <iframe id="playerFrame" title="Seoyeong's café playlist on Spotify"
+    data-src="https://open.spotify.com/embed/playlist/3dmO7t22NPcyCmJiOo9v8y?utm_source=generator"
+    width="100%" height="152" frameborder="0" loading="lazy"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+</div>
+
+<footer>© <span id="year"></span> Seoyeong Beck</footer>
+
+<script src="script.js?v=6"></script>
+</body>
+</html>
