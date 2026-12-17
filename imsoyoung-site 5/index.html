@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>imsoyoung.com</title>
+<meta name="description" content="Seoyeong Beck — designer with a background in fine arts.">
+<link rel="icon" href="images/avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Zen+Maru+Gothic:wght@700&family=Nunito:wght@400;600;700;800&family=Gaegu:wght@700&family=DM+Mono:wght@400;500&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=63">
+</head>
+<body>
+
+<!-- Loading intro: plays once per visit, click or press a key to skip -->
+<div id="intro" aria-hidden="true">
+  <svg width="0" height="0" style="position:absolute">
+    <filter id="sketch" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+      <feColorMatrix in="SourceGraphic" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -.3 -.59 -.11 0 1" result="dark"/>
+      <feGaussianBlur in="dark" stdDeviation="1.2" result="darkb"/>
+      <feComponentTransfer in="darkb" result="solid"><feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 1"/></feComponentTransfer>
+      <feComponentTransfer in="darkb" result="mid"><feFuncA type="discrete" tableValues="0 0 0 0 0 0 1 1 1 1"/></feComponentTransfer>
+      <feImage href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='3' height='3'><circle cx='1.5' cy='1.5' r='.8'/></svg>" x="0" y="0" width="3" height="3" result="dot"/>
+      <feTile in="dot" result="dots"/>
+      <feComposite in="dots" in2="mid" operator="in" result="tone"/>
+      <feColorMatrix in="SourceGraphic" type="saturate" values="0"/>
+      <feGaussianBlur stdDeviation="1.1"/>
+      <feConvolveMatrix order="3" kernelMatrix="-1 -1 -1 -1 8 -1 -1 -1 -1" preserveAlpha="true"/>
+      <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  6 6 6 0 -.36"/>
+      <feComponentTransfer result="ink"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+      <feMerge result="all"><feMergeNode in="tone"/><feMergeNode in="solid"/><feMergeNode in="ink"/></feMerge>
+      <feFlood flood-color="#e60023"/>
+      <feComposite in2="all" operator="in" result="redink"/>
+      <feFlood flood-color="#fff"/>
+      <feComposite in2="SourceAlpha" operator="in" result="paper"/>
+      <feMerge><feMergeNode in="paper"/><feMergeNode in="redink"/></feMerge>
+    </filter>
+    <filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+  </svg>
+  <div class="intro-board">
+    <svg class="intro-doodle" viewBox="0 0 400 380" aria-hidden="true">
+      <path class="d d1" pathLength="1" d="M -640 290 C -260 355, 90 372, 200 330 C 262 290, 362 205, 362 122 C 362 48, 252 22, 205 96 C 158 22, 40 44, 38 122 C 36 205, 122 292, 200 330 C 282 368, 500 372, 700 318 C 860 275, 960 200, 1040 100"/>
+      <path class="d d3" pathLength="1" d="M28 40 c -8 -14 10 -22 14 -8 c 4 -14 22 -6 14 8 l -14 16 z"/>
+      <path class="d d4" pathLength="1" d="M356 300 c -6 -11 8 -17 11 -6 c 3 -11 17 -5 11 6 l -11 12 z"/>
+      <path class="d d5" pathLength="1" d="M368 30 v 26 M355 43 h 26 M360 35 l 16 16 M376 35 l -16 16"/>
+      <path class="d d6" pathLength="1" d="M18 300 c 10 -14 26 -4 16 6 c -10 10 -24 -6 -8 -16 c 16 -10 30 8 18 20"/>
+      <path class="d d7" pathLength="1" d="M200 14 q 6 -10 12 0 q 6 10 12 0 q 6 -10 12 0"/>
+    </svg>
+    <div class="intro-col"><img src="images/intro/s2.jpg?v=2" alt="" style="--h:112px;--d:.15s"><img src="images/intro/s4.jpg?v=2" alt="" style="--h:62px;--d:.75s"></div>
+    <div class="intro-col"><div class="intro-me"><img src="images/intro/s1.jpg?v=2" alt="" style="--h:150px;--d:.35s"><span class="intro-saved">Saved ♡</span></div></div>
+    <div class="intro-col"><img src="images/intro/s3.jpg?v=2" alt="" style="--h:88px;--d:.55s"><img src="images/intro/s5.jpg?v=2" alt="" style="--h:80px;--d:.95s"></div>
+  </div>
+  <h1 class="intro-title"><span>Grace’s</span> Pinterest</h1>
+  <p class="intro-load">LOADING<i></i><i></i><i></i></p>
+  <div class="intro-bar"><b></b></div>
+</div>
+<script>
+  (function () {
+    var el = document.getElementById("intro"), seen = false;
+    try { seen = sessionStorage.getItem("intro"); sessionStorage.setItem("intro", "1"); } catch (e) {}
+    if (seen) { el.remove(); return; }
+    document.documentElement.classList.add("intro-on");
+    var t0 = Date.now(), done = false;
+    var min = matchMedia("(prefers-reduced-motion: reduce)").matches ? 700 : 3400;
+    function hide() {
+      if (done) return;
+      done = true;
+      el.classList.add("out");
+      document.documentElement.classList.remove("intro-on");
+      dispatchEvent(new Event("introdone"));
+      setTimeout(function () { el.remove(); }, 800);
+    }
+    addEventListener("load", function () { setTimeout(hide, Math.max(0, min - (Date.now() - t0))); });
+    setTimeout(hide, 5000);
+    el.addEventListener("click", hide);
+    addEventListener("keydown", hide, { once: true });
+  })();
+</script>
+
+<!-- Left rail (a bottom bar on phones): one icon per board -->
+<nav class="rail" aria-label="Boards">
+  <a class="rail-logo" href="#work" data-tip="Home"><img src="images/avatar.png" alt="Seoyeong Beck home"></a>
+  <a href="#work" data-board="work" data-tip="Work" aria-label="Work">
+    <svg viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5V20h-5.5v-5h-5v5H4z"/></svg></a>
+  <a href="#japan" data-board="japan" data-tip="Japan vibes" aria-label="Japan vibes">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></a>
+  <a href="#art" data-board="art" data-tip="Art work" aria-label="Art work">
+    <svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="16" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></a>
+  <a href="#about" data-board="about" data-tip="About me" aria-label="About me">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6"/></svg></a>
+  <a href="#resume" data-board="resume" data-tip="Resume" aria-label="Resume">
+    <svg viewBox="0 0 24 24"><path d="M6 3.5h8.5L18.5 7.5V20.5H6z"/><path d="M9 11h6.5M9 14.5h6.5M9 18h4"/></svg></a>
+  <a href="#hi" data-board="hi" data-tip="Say hi" aria-label="Say hi">
+    <svg viewBox="0 0 24 24"><path d="M4 5.5h16v11H10l-4.5 3.5v-3.5H4z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/></svg></a>
+</nav>
+
+<div class="page">
+  <header class="top">
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="search" type="search" placeholder="Search my pins" autocomplete="off">
+    </label>
+    <a class="me" href="#about" aria-label="About me"><img src="images/about/avatar.jpg" alt=""></a>
+  </header>
+
+  <nav class="tabs" aria-label="Boards">
+    <a href="#work" data-board="work">Work</a>
+    <a href="#japan" data-board="japan">Japan vibes</a>
+    <a href="#art" data-board="art">Art work</a>
+    <a href="#about" data-board="about">About me</a>
+    <a href="#resume" data-board="resume">Resume</a>
+    <a href="#hi" data-board="hi">Say hi</a>
+  </nav>
+
+  <main>
+    <h1 class="sr">Seoyeong Beck — portfolio</h1>
+    <div class="board" id="board"></div>
+    <p class="empty" id="empty" hidden>No pins match that search.</p>
+  </main>
+
+  <footer>© <span id="year"></span> Seoyeong Beck · imsoyoung.com</footer>
+</div>
+
+<!-- Pin viewer: opens when you click a pin -->
+<dialog class="viewer" id="viewer" aria-label="Pin">
+  <button class="v-close" id="vClose" aria-label="Close">×</button>
+  <div class="v-card">
+    <div class="v-img"><img id="vImg" alt=""></div>
+    <div class="v-info">
+      <span class="v-board" id="vBoard"></span>
+      <h2 id="vTitle"></h2>
+      <p id="vSub"></p>
+      <div class="v-by"><img src="images/avatar.png" alt=""><span>Seoyeong Beck</span></div>
+      <span class="v-count" id="vCount"></span>
+    </div>
+  </div>
+  <button class="v-prev" id="vPrev" aria-label="Previous pin">‹</button>
+  <button class="v-next" id="vNext" aria-label="Next pin">›</button>
+</dialog>
+
+<!-- Playlist: Spotify player that stays in the corner while you browse.
+     To change the playlist, swap the playlist id in data-src. -->
+<button class="radio" id="radioBtn" aria-controls="player" aria-expanded="false"><span class="eq"><i></i><i></i><i></i></span>my playlist</button>
+<div class="player" id="player" hidden>
+  <div class="player-bar">
+    <span>♫ now playing</span>
+    <button id="playerHide" aria-label="Hide player">–</button>
+  </div>
+  <iframe id="playerFrame" title="Seoyeong's playlist on Spotify"
+    data-src="https://open.spotify.com/embed/playlist/3dmO7t22NPcyCmJiOo9v8y?utm_source=generator"
+    width="100%" height="152" frameborder="0" loading="lazy"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+</div>
+
+<script src="script.js?v=26"></script>
+</body>
+</html>
