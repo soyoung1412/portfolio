@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusCares · imsoyoung.com</title>
+<meta name="description" content="CampusCares: redesigning a volunteer platform so Cornell students go from interested to showing up. A case study in progress by Seoyeong Beck.">
+<link rel="icon" href="images/avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nanum+Pen+Script&family=Gaegu:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="case.css?v=10">
+</head>
+<body>
+<!-- CampusCares case study (in progress). Images live in images/work/campuscares/. -->
+
+<header class="bar">
+  <a class="back" href="index.html#work" data-back><span>←</span> Back to my pins</a>
+  <a class="bar-me" href="index.html#work"><img src="images/avatar.png" alt="">Seoyeong Beck</a>
+</header>
+
+<nav class="toc" aria-label="Case study sections">
+  <a href="#context">Context</a>
+  <a href="#data">The data</a>
+  <a href="#solution">Solution</a>
+  <a href="#features">Features</a>
+  <a href="#decisions">Design decisions</a>
+  <a href="#next">Next steps</a>
+</nav>
+
+<main class="cs">
+  <!-- ========== INTRO ========== -->
+  <div class="hero-red hero-web">
+    <div class="hero-word">
+      <span class="wip-tag"><i></i>Currently working on it</span>
+      <b>CampusCares</b>
+      <small>a volunteer platform for Cornell</small>
+    </div>
+    <div class="hero-shot">
+      <img src="images/work/campuscares/home.jpg" alt="The new CampusCares homepage: Find a way to help this week, with three event cards" width="1368" height="1012">
+    </div>
+  </div>
+
+  <h1>Helping Students Go from Interested to Showing Up</h1>
+  <p class="lead">CampusCares connects Cornell students with volunteer work in Ithaca. I'm redesigning it so <b>picking a first event feels easy.</b></p>
+  <dl class="meta">
+    <div><dt>Role</dt><dd>Product Designer</dd></div>
+    <div><dt>Team</dt><dd>1 Designer (me, solo)<br>3 Project Leads<br>5 Developers<br>2 Marketing</dd></div>
+    <div><dt>Timeline</dt><dd>Oct 2026 – Present</dd></div>
+    <div><dt>Skills</dt><dd>UI redesign<br>Data analysis</dd></div>
+  </dl>
+
+  <!-- ========== CONTEXT ========== -->
+  <section id="context">
+    <span class="kicker">Context</span>
+    <h2>Wanting to help is easy. Picking a first event is harder.</h2>
+    <p>Students come to CampusCares to find a way to help, from serving at a soup kitchen to a winter festival. I came to design from fine arts to <b>use my eye for visuals to help people,</b> and this project lets me do that for students who want to help too.</p>
+    <figure class="frame"><img src="images/work/campuscares/before.jpg" alt="The original events page: red buttons, small grey text and stacked dates on each card" width="1600" height="769" loading="lazy">
+      <figcaption>Before: the original events page.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ========== DATA ========== -->
+  <section id="data">
+    <span class="kicker">What the data showed</span>
+    <h2>2 out of 3 students who joined never signed up for an event</h2>
+    <p>I tracked how far each student got after making an account. <b>The biggest drop came before anyone volunteered.</b></p>
+    <div class="funnel">
+      <div style="--w:100%"><span>Made an account</span><b>360 <small>100%</small></b><i></i></div>
+      <div style="--w:33%"><span>Registered for an event</span><b>117 <small>33%</small></b><i></i></div>
+      <div style="--w:24%"><span>Showed up</span><b>85 <small>24%</small></b><i></i></div>
+      <div style="--w:12%"><span>Came back for another</span><b>43 <small>12%</small></b><i></i></div>
+      <p class="src">CampusCares user data, Sept – Dec 2025. Out of all 360 accounts, including staff.</p>
+    </div>
+
+    <p class="label">Key insights:</p>
+    <div class="cards two">
+      <div class="card left">
+        <span class="num">1</span>
+        <h3>Friends bring friends</h3>
+        <p><b>74%</b> of students with a friend on CampusCares had been to an event, vs. <b>13%</b> without one. So I looked at how visible other people were.</p>
+      </div>
+      <div class="card left">
+        <span class="num">2</span>
+        <h3>Unclear commitments</h3>
+        <p>The green “Signed Up” label was also the cancel button, and the 7-hour limit only showed up as an error.</p>
+        <img class="mini" src="images/work/campuscares/error.jpg" alt="Error: Cannot unregister within 7 hours of the event" width="900" height="276" loading="lazy">
+      </div>
+    </div>
+
+    <div class="hmw">
+      <span>How might we…</span>
+      <p>help students feel <b>ready to commit</b> to their first volunteer event?</p>
+    </div>
+  </section>
+
+  <!-- ========== SOLUTION ========== -->
+  <section id="solution">
+    <span class="kicker">The solution</span>
+    <h2>What you can do, who's going and where you stand</h2>
+    <p>Every event card on the new homepage answers the questions a student has <b>before saying yes:</b> what it is, when, who else is going and whether they're signed up.</p>
+    <figure class="frame"><img src="images/work/campuscares/home.jpg" alt="The new homepage with filters and three event cards" width="1368" height="1012" loading="lazy"></figure>
+  </section>
+
+  <!-- ========== FEATURES ========== -->
+  <section id="features">
+    <span class="kicker">Features</span>
+    <h2>Answering the questions that come before “yes”</h2>
+
+    <div class="feature wide">
+      <div class="panel card-shot"><img src="images/work/campuscares/f-faces.jpg" alt="Card: four faces and an empty dashed circle, 4 of 5 going, 1 spot left" width="900" height="380" loading="lazy"></div>
+      <div>
+        <h3 class="q">“Will I be the only one there?”</h3>
+        <p>Faces of who's going, with the exact count. Open spots are <b>dashed circles,</b> so you can picture yourself in one.</p>
+      </div>
+    </div>
+    <div class="feature wide flip">
+      <div class="panel card-shot"><img src="images/work/campuscares/f-signed.jpg" alt="Card: You're signed up, with a separate Unregister button" width="900" height="298" loading="lazy"></div>
+      <div>
+        <h3 class="q">“Am I actually signed up?”</h3>
+        <p>Your status and the cancel button are now <b>two separate things,</b> so saying yes feels less risky.</p>
+      </div>
+    </div>
+    <div class="feature wide">
+      <div class="panel card-shot"><img src="images/work/campuscares/f-filters.jpg" alt="Filters: All, This week, Weekends, above an event with date, time and place" width="900" height="406" loading="lazy"></div>
+      <div>
+        <h3 class="q">“Does this fit my week?”</h3>
+        <p>Filters sit right under the headline, and date, time and place are <b>in the same spot on every card.</b></p>
+      </div>
+    </div>
+    <div class="feature wide flip">
+      <div class="panel card-shot"><img src="images/work/campuscares/f-team.jpg" alt="Meet the team page with student profiles" width="1000" height="789" loading="lazy"></div>
+      <div>
+        <h3 class="q">“Who is behind this?”</h3>
+        <p>The team page shows the students who run CampusCares, with hometowns, clubs and favorite service moments. <b>Real people, not just a platform.</b></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DESIGN DECISIONS ========== -->
+  <section id="decisions">
+    <span class="kicker">Design decisions</span>
+    <h2>Capacity: a bar or faces?</h2>
+    <p>The team liked my first bar, then debated faces. The hardest case was a <b>nearly empty event,</b> where students hesitate most.</p>
+    <div class="cards two compare">
+      <div class="card left">
+        <span class="tag">Iteration 1</span>
+        <h3>A bar that fills up</h3>
+        <img src="images/work/campuscares/it-bar.jpg" alt="Progress bar: 1 of 10 going, 9 spots left" width="900" height="215" loading="lazy">
+        <ul class="pc"><li class="yes">Quick to read</li><li class="no">Nearly empty looks unpopular</li><li class="no">Doesn't show who's going</li></ul>
+      </div>
+      <div class="card left chosen">
+        <span class="tag">Chosen ★</span>
+        <h3>Faces + the count</h3>
+        <img src="images/work/campuscares/it-faces.jpg" alt="One face and three dashed circles: 1 of 10 going, 9 spots left" width="900" height="286" loading="lazy">
+        <ul class="pc"><li class="yes">One face says someone's going</li><li class="yes">Most students have a Google photo</li><li class="no">Faces aren't exact, so I kept numbers</li></ul>
+      </div>
+    </div>
+
+    <h2 class="sub">Color: moving away from red</h2>
+    <p>The team felt red <b>blended into Cornell's campus,</b> so I made three alternatives with the same layout to keep the choice only about color.</p>
+    <div class="colors">
+      <figure>
+        <img src="images/work/campuscares/c-red.jpg" alt="Iteration 1 in red" width="1100" height="825" loading="lazy">
+        <figcaption><span class="tag">Iteration 1</span><b>Red</b>
+          <ul class="pc"><li class="yes">Familiar to students</li><li class="no">Blends in at Cornell</li><li class="no">Grey text was hard to read</li></ul></figcaption>
+      </figure>
+      <figure class="chosen">
+        <img src="images/work/campuscares/c-purple.jpg" alt="The homepage in purple" width="1100" height="816" loading="lazy">
+        <figcaption><span class="tag">Current choice ★</span><b>Purple</b>
+          <ul class="pc"><li class="yes">Stands apart from Cornell red</li><li class="yes">Best contrast for white text</li><li class="yes">Never looks like an error or success</li></ul></figcaption>
+      </figure>
+      <figure>
+        <img src="images/work/campuscares/c-blue.jpg" alt="The homepage in blue" width="1100" height="816" loading="lazy">
+        <figcaption><span class="tag">Also explored</span><b>Blue</b>
+          <ul class="pc"><li class="yes">Easy to read</li><li class="no">Feels like a plain link</li></ul></figcaption>
+      </figure>
+      <figure>
+        <img src="images/work/campuscares/c-green.jpg" alt="The homepage in green" width="1100" height="816" loading="lazy">
+        <figcaption><span class="tag">Also explored</span><b>Green</b>
+          <ul class="pc"><li class="yes">Fits community service</li><li class="no">Old site used green for “signed up”</li><li class="no">Lowest button contrast</li></ul></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ========== NEXT STEPS ========== -->
+  <section id="next">
+    <span class="kicker">Where it stands</span>
+    <div class="stat">
+      <b>33%</b>
+      <div>
+        <h2>The number I want to move</h2>
+        <p>The redesign hasn't launched yet, and the team votes on the final color over winter break. After launch I'll track <b>how many new students sign up for a first event,</b> compared with the same months last year.</p>
+      </div>
+    </div>
+
+    <p class="label">What I'd tell myself at the start:</p>
+    <div class="next"><h3>Look at the data before the screens</h3><p>The data showed students left much earlier than I thought.</p></div>
+    <div class="next"><h3>Use less color than you think</h3><p>One color on mostly white made it obvious what to press.</p></div>
+
+    <p class="label">Next, finding out why students stop:</p>
+    <div class="cards three">
+      <div class="card left"><span class="num">1</span><h3>Interview</h3><p>Students who joined but never signed up.</p></div>
+      <div class="card left"><span class="num">2</span><h3>Test</h3><p>Can they pick an event and explain what they signed up for?</p></div>
+      <div class="card left"><span class="num">3</span><h3>Warn early</h3><p>Show the cancel deadline before sign-up, not after.</p></div>
+    </div>
+  </section>
+
+  <a class="done" href="index.html#work" data-back>← Back to my pins</a>
+</main>
+
+<script>
+  // Back buttons: return to the exact spot on the board if you came from there
+  document.querySelectorAll("[data-back]").forEach((a) => a.addEventListener("click", (e) => {
+    if (document.referrer && new URL(document.referrer).pathname.replace(/index\.html$/, "") === location.pathname.replace(/[^/]*$/, "") && history.length > 1) {
+      e.preventDefault();
+      history.back();
+    }
+  }));
+
+  // Red dot on the section you're reading
+  const links = [...document.querySelectorAll(".toc a")];
+  const spy = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      links.forEach((a) => {
+        const on = a.getAttribute("href") === "#" + e.target.id;
+        a.classList.toggle("on", on);
+        if (on) a.parentElement.scrollTo({ left: a.offsetLeft - 16, behavior: "smooth" }); // phones: slide the tab into view
+      });
+    });
+  }, { rootMargin: "-40% 0px -55% 0px" });
+  document.querySelectorAll("main section[id]").forEach((s) => spy.observe(s));
+  links[0].classList.add("on");
+</script>
+</body>
+</html>

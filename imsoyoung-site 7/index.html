@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>imsoyoung.com</title>
+<meta name="description" content="Seoyeong Beck — designer with a background in fine arts.">
+<link rel="icon" href="images/avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Zen+Maru+Gothic:wght@700&family=Nunito:wght@400;600;700;800&family=Gaegu:wght@700&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=69">
+</head>
+<body>
+
+<!-- Loading intro: plays once per visit, click or press a key to skip -->
+<div id="intro" aria-hidden="true">
+  <svg width="0" height="0" style="position:absolute">
+    <filter id="sketch" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+      <feColorMatrix in="SourceGraphic" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -.3 -.59 -.11 0 1" result="dark"/>
+      <feGaussianBlur in="dark" stdDeviation="1.2" result="darkb"/>
+      <feComponentTransfer in="darkb" result="solid"><feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 1"/></feComponentTransfer>
+      <feComponentTransfer in="darkb" result="mid"><feFuncA type="discrete" tableValues="0 0 0 0 0 0 1 1 1 1"/></feComponentTransfer>
+      <feImage href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='3' height='3'><circle cx='1.5' cy='1.5' r='.8'/></svg>" x="0" y="0" width="3" height="3" result="dot"/>
+      <feTile in="dot" result="dots"/>
+      <feComposite in="dots" in2="mid" operator="in" result="tone"/>
+      <feColorMatrix in="SourceGraphic" type="saturate" values="0"/>
+      <feGaussianBlur stdDeviation="1.1"/>
+      <feConvolveMatrix order="3" kernelMatrix="-1 -1 -1 -1 8 -1 -1 -1 -1" preserveAlpha="true"/>
+      <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  6 6 6 0 -.36"/>
+      <feComponentTransfer result="ink"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+      <feMerge result="all"><feMergeNode in="tone"/><feMergeNode in="solid"/><feMergeNode in="ink"/></feMerge>
+      <feFlood flood-color="#e60023"/>
+      <feComposite in2="all" operator="in" result="redink"/>
+      <feFlood flood-color="#fff"/>
+      <feComposite in2="SourceAlpha" operator="in" result="paper"/>
+      <feMerge><feMergeNode in="paper"/><feMergeNode in="redink"/></feMerge>
+    </filter>
+    <defs><pattern id="ih" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V3" stroke="#e60023" stroke-width=".8"/></pattern></defs>
+    <filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+  </svg>
+  <div class="intro-board">
+    <svg class="intro-doodle" viewBox="0 0 400 380" aria-hidden="true">
+      <path class="d d1" pathLength="1" d="M -640 290 C -260 355, 90 372, 200 330 C 262 290, 362 205, 362 122 C 362 48, 252 22, 205 96 C 158 22, 40 44, 38 122 C 36 205, 122 292, 200 330 C 282 368, 500 372, 700 318 C 860 275, 960 200, 1040 100"/>
+      <path class="d d3" pathLength="1" d="M28 40 c -8 -14 10 -22 14 -8 c 4 -14 22 -6 14 8 l -14 16 z"/>
+      <path class="d d4" pathLength="1" d="M356 300 c -6 -11 8 -17 11 -6 c 3 -11 17 -5 11 6 l -11 12 z"/>
+      <path class="d d5" pathLength="1" d="M368 30 v 26 M355 43 h 26 M360 35 l 16 16 M376 35 l -16 16"/>
+      <path class="d d6" pathLength="1" d="M18 300 c 10 -14 26 -4 16 6 c -10 10 -24 -6 -8 -16 c 16 -10 30 8 18 20"/>
+      <path class="d d7" pathLength="1" d="M200 14 q 6 -10 12 0 q 6 10 12 0 q 6 -10 12 0"/>
+    </svg>
+    <div class="intro-col"><svg class="pic" viewBox="0 0 92 112" style="--h:112px;--d:0.15s" aria-hidden="true"><g fill="none" stroke="#e60023" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="58" y="6" width="28" height="30" rx="1"/><path d="M72 6V36M58 21H86"/><path d="M78 12q4 2 2 6q-4-1-2-6zM64 26q3 3 0 6q-3-3 0-6z" fill="#e60023"/>
+<path d="M12.0 8.0 L13.6 11.8 L17.7 12.1 L14.6 14.8 L15.5 18.9 L12.0 16.7 L8.5 18.9 L9.4 14.8 L6.3 12.1 L10.4 11.8Z" fill="#fff"/><path d="M44.0 6.0 L45.1 8.5 L47.8 8.8 L45.7 10.6 L46.4 13.2 L44.0 11.8 L41.6 13.2 L42.3 10.6 L40.2 8.8 L42.9 8.5Z" fill="#fff"/>
+<path d="M6 101H86"/><path d="M6 104L16 101M14 104L24 101M70 104L80 101" stroke-width=".7"/>
+<path d="M18 54L22 86H40L44 54Z" fill="#fff"/><path d="M20.4 70L41.6 70L40 86H22Z" fill="url(#ih)"/><path d="M31 86V95M23 96H39"/>
+<path d="M19 54Q19 42 31 42Q43 42 43 54Q40 51 37 54Q34 51 31 54Q28 51 25 54Q22 51 19 54Z" fill="#fff"/><circle cx="31" cy="38" r="3.2" fill="#e60023"/><circle cx="30" cy="37" r=".9" fill="#fff" stroke="none"/><path d="M31 35q2-6 6-9M38 46L46 22"/>
+<path d="M52 58L56 90H74L78 58Z" fill="#fff"/><path d="M54.2 72L75.8 72L74 90H56Z" fill="#e60023"/><circle cx="62" cy="80" r="1.4" fill="#fff" stroke="none"/><circle cx="68" cy="84" r="1.1" fill="#fff" stroke="none"/><circle cx="66" cy="76" r=".9" fill="#fff" stroke="none"/>
+<path d="M65 90V97M57 98H73"/>
+<path d="M53 58Q53 46 65 46Q77 46 77 58Q74 55 71 58Q68 55 65 58Q62 55 59 58Q56 55 53 58Z" fill="#fff"/><circle cx="65" cy="42" r="3.2" fill="#e60023"/><circle cx="64" cy="41" r=".9" fill="#fff" stroke="none"/><path d="M65 39q2-6 6-9M72 50L80 26"/></g></svg><svg class="pic" viewBox="0 0 92 62" style="--h:62px;--d:0.75s" aria-hidden="true"><g fill="none" stroke="#e60023" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M64 20q4-3 8 0t8 0M68 30q3-2 6 0t6 0M60 40q4-3 8 0t8 0" stroke-width=".8"/>
+<path d="M4 58H88"/><path d="M7 58Q9 40 5 24M12 58Q12 44 16 30M18 58Q16 48 21 38M24 58Q24 50 22 44"/>
+<path d="M28 58Q28 34 38 32Q48 34 48 58Z" fill="url(#ih)"/><path d="M28 58Q28 34 38 32Q48 34 48 58Z"/>
+<path d="M29 22Q29 9 38 9Q47 9 47 22L46 28L30 28Z" fill="#e60023"/>
+<path d="M46 58Q46 38 54 36Q62 38 62 58Z" fill="#fff"/>
+<path d="M46 25Q45 12 54 12Q63 12 62 25L63 46Q59 48 58 40L50 40Q49 48 45 46Z" fill="#e60023"/>
+<path d="M80.0 5.0 L81.3 8.2 L84.8 8.5 L82.1 10.7 L82.9 14.0 L80.0 12.2 L77.1 14.0 L77.9 10.7 L75.2 8.5 L78.7 8.2Z" fill="#fff"/><path d="M50 6c-1.5-2.5 2-4 3-1.5c1-2.5 4.5-1 3 1.5l-3 3z" fill="#e60023"/></g></svg></div>
+    <div class="intro-col"><div class="intro-me"><svg class="pic" viewBox="0 0 92 150" style="--h:150px;--d:0.35s" aria-hidden="true"><g fill="none" stroke="#e60023" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 6V100M16 6V100M76 6V100M84 6V100" stroke-width=".6"/>
+<path d="M4 100H88"/><circle cx="12" cy="110" r="2.4"/><circle cx="22" cy="118" r="1.8"/><circle cx="80" cy="112" r="2.4"/><circle cx="72" cy="144" r="2"/><circle cx="14" cy="140" r="2.4"/><circle cx="85" cy="130" r="1.6"/><circle cx="26" cy="146" r="1.6"/><circle cx="8" cy="126" r="1.4"/>
+<path d="M80.0 18.0 L81.6 21.8 L85.7 22.1 L82.6 24.8 L83.5 28.9 L80.0 26.7 L76.5 28.9 L77.4 24.8 L74.3 22.1 L78.4 21.8Z" fill="#fff"/><path d="M12.0 43.5 L13.2 46.4 L16.3 46.6 L13.9 48.6 L14.6 51.6 L12.0 50.0 L9.4 51.6 L10.1 48.6 L7.7 46.6 L10.8 46.4Z" fill="#fff"/>
+<ellipse cx="34" cy="134" rx="9" ry="5" fill="#fff"/><ellipse cx="68" cy="134" rx="9" ry="5" fill="#fff"/>
+<path d="M22 128Q18 100 34 90L66 90Q82 100 78 128Q66 136 50 132Q34 136 22 128Z" fill="#e60023"/>
+<path d="M46 93V108M54 93V108M30 120Q40 113 50 120Q60 113 70 120" stroke="#fff" stroke-width=".9"/>
+<circle cx="58" cy="130" r="4" fill="#fff"/>
+<path d="M34 96Q18 92 20 72L29 71Q30 86 40 90Z" fill="#e60023"/>
+<circle cx="24" cy="67" r="6" fill="#fff"/><path d="M19 63q-2-4 1-6M23 61q-1-5 2-6M27 62q1-5 4-5M29 66q3-2 5 0"/>
+<ellipse cx="50" cy="64" rx="22" ry="21" fill="#fff"/>
+<path d="M34 42L30 20L46 32Z" fill="#e60023"/><path d="M66 42L70 20L54 32Z" fill="#e60023"/>
+<path d="M34 34l4-2M33 28l3-1M66 34l-4-2M67 28l-3-1" stroke="#fff" stroke-width=".8"/>
+<path d="M26 68Q22 34 50 32Q78 34 74 68L76 86Q68 88 67 76L67 58L63 49L60 59L55 47L51 60L46 47L42 59L38 49L33 58L33 76Q32 88 24 86Z" fill="#e60023"/>
+<path d="M44 40l-4 8M56 39l3 8" stroke="#fff" stroke-width=".8"/>
+<ellipse cx="43" cy="69" rx="3.2" ry="4.3" fill="#e60023"/><circle cx="41.9" cy="67.3" r="1.2" fill="#fff" stroke="none"/><ellipse cx="59" cy="69" rx="3.2" ry="4.3" fill="#e60023"/><circle cx="57.9" cy="67.3" r="1.2" fill="#fff" stroke="none"/>
+<path d="M34 76l3-2M37 77l3-2M62 76l3-2M65 77l3-2"/>
+<path d="M49 79q1.5-1.4 3 0"/>
+<text x="56" y="16" font-size="10" font-family="Gaegu, cursive" fill="#e60023" stroke="none">nya~</text></g></svg><span class="intro-saved">Saved ♡</span></div></div>
+    <div class="intro-col"><svg class="pic heartp" viewBox="0 0 92 88" style="--h:88px;--d:0.55s" aria-hidden="true"><g fill="none" stroke="#e60023" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<defs><clipPath id="phc"><path d="M46 84C20 66 3 46 4 26C5 10 18 3 30 4C38 5 44 10 46 17C48 10 54 5 62 4C74 3 87 10 88 26C89 46 72 66 46 84Z"/></clipPath></defs>
+<path d="M46 84C20 66 3 46 4 26C5 10 18 3 30 4C38 5 44 10 46 17C48 10 54 5 62 4C74 3 87 10 88 26C89 46 72 66 46 84Z" fill="#fff" stroke-width="1.8"/>
+<g clip-path="url(#phc)">
+<path d="M28 50Q26 24 46 23Q66 24 64 50L67 80Q58 84 57 64L35 64Q34 84 25 80Z" fill="#e60023"/>
+<path d="M22 92Q24 68 46 64Q68 68 70 92Z" fill="url(#ih)"/><path d="M22 92Q24 68 46 64Q68 68 70 92Z"/>
+<ellipse cx="46" cy="46" rx="15" ry="14" fill="#fff"/>
+<path d="M30 46Q30 26 46 26Q62 26 62 46L58 37L55 45L51 35L47 46L43 35L39 45L35 37Z" fill="#e60023"/>
+<ellipse cx="40" cy="49" rx="2.8" ry="3.8" fill="#e60023"/><circle cx="39.2" cy="47" r="1.2" fill="#fff" stroke="none"/><ellipse cx="52" cy="49" rx="2.8" ry="3.8" fill="#e60023"/><circle cx="51.2" cy="47" r="1.2" fill="#fff" stroke="none"/>
+<path d="M44 56q2 1.6 4 0"/><path d="M34 54l2-1.4M36 55l2-1.4M54 54l2-1.4M56 55l2-1.4"/>
+<path d="M62 30Q56 18 62 10Q66 16 66 26Z" fill="url(#ih)"/><path d="M62 30Q56 18 62 10Q66 16 66 26Z"/><path d="M64 28Q66 12 76 8Q76 20 68 28Z" fill="#fff"/><path d="M66 28Q72 18 76 8M68 22l4 0M67 17l5-1"/><path d="M66 30Q76 22 84 22Q80 32 68 32Z" fill="url(#ih)"/><path d="M66 30Q76 22 84 22Q80 32 68 32Z"/><circle cx="64" cy="31" r="4" fill="#fff"/>
+</g>
+<text x="2" y="80" font-size="8" font-family="Gaegu, cursive" fill="#e60023" stroke="none">Phoebe</text><path d="M84.0 69.5 L85.2 72.4 L88.3 72.6 L85.9 74.6 L86.6 77.6 L84.0 76.0 L81.4 77.6 L82.1 74.6 L79.7 72.6 L82.8 72.4Z" fill="#fff"/></g></svg><svg class="pic" viewBox="0 0 92 80" style="--h:80px;--d:0.95s" aria-hidden="true"><g fill="none" stroke="#e60023" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="92" height="80" fill="#e60023" stroke="none"/>
+<path d="M12.0 9.0 L13.3 12.2 L16.8 12.5 L14.1 14.7 L14.9 18.0 L12.0 16.2 L9.1 18.0 L9.9 14.7 L7.2 12.5 L10.7 12.2Z" fill="#fff"/><path d="M80.0 57.5 L81.2 60.4 L84.3 60.6 L81.9 62.6 L82.6 65.6 L80.0 64.0 L77.4 65.6 L78.1 62.6 L75.7 60.6 L78.8 60.4Z" fill="#fff"/><path d="M76.0 11.0 L76.8 12.9 L78.9 13.1 L77.3 14.4 L77.8 16.4 L76.0 15.3 L74.2 16.4 L74.7 14.4 L73.1 13.1 L75.2 12.9Z" fill="#fff"/><path d="M14.0 61.0 L14.8 62.9 L16.9 63.1 L15.3 64.4 L15.8 66.4 L14.0 65.3 L12.2 66.4 L12.7 64.4 L11.1 63.1 L13.2 62.9Z" fill="#fff"/>
+<rect x="30" y="6" width="32" height="68" rx="7" fill="#fff"/><path d="M41 10h10"/>
+<rect x="34" y="16" width="11" height="18" rx="2" fill="url(#ih)"/><rect x="47" y="16" width="11" height="11" rx="2"/>
+<rect x="34" y="37" width="11" height="11" rx="2"/><rect x="47" y="30" width="11" height="19" rx="2" fill="#e60023"/>
+<rect x="34" y="51" width="11" height="16" rx="2" fill="#e60023"/><rect x="47" y="52" width="11" height="15" rx="2" fill="url(#ih)"/>
+<path d="M72 36q0-8 6-8q6 0 6 8v10l-2-2-2 2-2-2-2 2-2-2-2 2z" fill="#fff"/><circle cx="76" cy="36" r="1" fill="#e60023" stroke="none"/><circle cx="80" cy="36" r="1" fill="#e60023" stroke="none"/></g></svg></div>
+  </div>
+  <h1 class="intro-title"><span>Grace’s</span> Pinterest</h1>
+  <p class="intro-load">LOADING<i></i><i></i><i></i></p>
+  <div class="intro-bar"><b></b></div>
+</div>
+<script>
+  (function () {
+    var el = document.getElementById("intro"), seen = false;
+    try { seen = sessionStorage.getItem("intro"); sessionStorage.setItem("intro", "1"); } catch (e) {}
+    if (seen) { el.remove(); return; }
+    document.documentElement.classList.add("intro-on");
+    var t0 = Date.now(), done = false;
+    var min = matchMedia("(prefers-reduced-motion: reduce)").matches ? 700 : 3400;
+    function hide() {
+      if (done) return;
+      done = true;
+      el.classList.add("out");
+      document.documentElement.classList.remove("intro-on");
+      dispatchEvent(new Event("introdone"));
+      setTimeout(function () { el.remove(); }, 800);
+    }
+    addEventListener("load", function () { setTimeout(hide, Math.max(0, min - (Date.now() - t0))); });
+    setTimeout(hide, 5000);
+    el.addEventListener("click", hide);
+    addEventListener("keydown", hide, { once: true });
+  })();
+</script>
+
+<!-- Left rail (a bottom bar on phones): one icon per board -->
+<nav class="rail" aria-label="Boards">
+  <a class="rail-logo" href="#work" data-tip="Home"><img src="images/avatar.png" alt="Seoyeong Beck home"></a>
+  <a href="#work" data-board="work" data-tip="Work" aria-label="Work">
+    <svg viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5V20h-5.5v-5h-5v5H4z"/></svg></a>
+  <a href="#japan" data-board="japan" data-tip="Japan vibes" aria-label="Japan vibes">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></a>
+  <a href="#art" data-board="art" data-tip="Art work" aria-label="Art work">
+    <svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="16" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></a>
+  <a href="#about" data-board="about" data-tip="About me" aria-label="About me">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6"/></svg></a>
+  <a href="#resume" data-board="resume" data-tip="Resume" aria-label="Resume">
+    <svg viewBox="0 0 24 24"><path d="M6 3.5h8.5L18.5 7.5V20.5H6z"/><path d="M9 11h6.5M9 14.5h6.5M9 18h4"/></svg></a>
+  <a href="#hi" data-board="hi" data-tip="Say hi" aria-label="Say hi">
+    <svg viewBox="0 0 24 24"><path d="M4 5.5h16v11H10l-4.5 3.5v-3.5H4z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/></svg></a>
+</nav>
+
+<div class="page">
+  <header class="top">
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="search" type="search" placeholder="Search my pins" autocomplete="off">
+    </label>
+    <a class="me" href="#about" aria-label="About me"><img src="images/about/avatar.jpg" alt=""></a>
+  </header>
+
+  <nav class="tabs" aria-label="Boards">
+    <a href="#work" data-board="work">Work</a>
+    <a href="#japan" data-board="japan">Japan vibes</a>
+    <a href="#art" data-board="art">Art work</a>
+    <a href="#about" data-board="about">About me</a>
+    <a href="#resume" data-board="resume">Resume</a>
+    <a href="#hi" data-board="hi">Say hi</a>
+  </nav>
+
+  <main>
+    <h1 class="sr">Seoyeong Beck — portfolio</h1>
+    <div class="board" id="board"></div>
+    <p class="empty" id="empty" hidden>No pins match that search.</p>
+  </main>
+
+  <footer>© <span id="year"></span> Seoyeong Beck · imsoyoung.com</footer>
+</div>
+
+<!-- Pin viewer: opens when you click a pin -->
+<dialog class="viewer" id="viewer" aria-label="Pin">
+  <button class="v-close" id="vClose" aria-label="Close">×</button>
+  <div class="v-card">
+    <div class="v-img"><img id="vImg" alt=""></div>
+    <div class="v-info">
+      <span class="v-board" id="vBoard"></span>
+      <h2 id="vTitle"></h2>
+      <p id="vSub"></p>
+      <div class="v-by"><img src="images/avatar.png" alt=""><span>Seoyeong Beck</span></div>
+      <span class="v-count" id="vCount"></span>
+    </div>
+  </div>
+  <button class="v-prev" id="vPrev" aria-label="Previous pin">‹</button>
+  <button class="v-next" id="vNext" aria-label="Next pin">›</button>
+</dialog>
+
+<!-- Playlist: Spotify player that stays in the corner while you browse.
+     To change the playlist, swap the playlist id in data-src. -->
+<button class="radio" id="radioBtn" aria-controls="player" aria-expanded="false"><span class="eq"><i></i><i></i><i></i></span>my playlist</button>
+<div class="player" id="player" hidden>
+  <div class="player-bar">
+    <span>♫ now playing</span>
+    <button id="playerHide" aria-label="Hide player">–</button>
+  </div>
+  <iframe id="playerFrame" title="Seoyeong's playlist on Spotify"
+    data-src="https://open.spotify.com/embed/playlist/3dmO7t22NPcyCmJiOo9v8y?utm_source=generator"
+    width="100%" height="152" frameborder="0" loading="lazy"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+</div>
+
+<script src="script.js?v=26"></script>
+</body>
+</html>
