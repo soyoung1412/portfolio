@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Braindump · imsoyoung.com</title>
+<meta name="description" content="Braindump: a Pinterest concept by Seoyeong Beck. Save a pin in one tap, sort it later.">
+<link rel="icon" href="images/avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nanum+Pen+Script&family=Gaegu:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="case.css?v=10">
+</head>
+<body>
+<!-- Braindump case study. Images live in images/work/braindump/. -->
+
+<header class="bar">
+  <a class="back" href="index.html#work" data-back><span>←</span> Back to my pins</a>
+  <a class="bar-me" href="index.html#work"><img src="images/avatar.png" alt="">Seoyeong Beck</a>
+</header>
+
+<nav class="toc" aria-label="Case study sections">
+  <a href="#context">Context</a>
+  <a href="#final">Final designs</a>
+  <a href="#research">Research</a>
+  <a href="#decisions">Design decisions</a>
+  <a href="#testing">Testing</a>
+  <a href="#reflections">Reflections</a>
+</nav>
+
+<main class="cs">
+  <!-- ========== INTRO ========== -->
+  <div class="hero-red">
+    <div class="hero-word">
+      <span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.4 11.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8z"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7M9.5 12.5h5"/></svg></span>
+      <b>Braindump</b>
+      <small>a Pinterest concept</small>
+    </div>
+    <div class="hero-phones">
+      <img src="images/work/braindump/ph-home.jpg" alt="Pinterest home feed with the Braindump button" width="318" height="650">
+      <img src="images/work/braindump/ph-preselect.jpg" alt="The Braindump page" width="318" height="652">
+    </div>
+  </div>
+
+  <h1>Save Now, Sort Later: Braindump for Pinterest</h1>
+  <p class="lead">Braindump lets you save a pin in one tap, without picking a board, and sort it later when you're ready.</p>
+  <dl class="meta">
+    <div><dt>Role</dt><dd>Product Designer</dd></div>
+    <div><dt>Timeline</dt><dd>Sept – Nov 2026</dd></div>
+    <div><dt>Participants</dt><dd>9 (brainstorming &amp; testing)</dd></div>
+    <div><dt>Class</dt><dd>Intro to Digital Product Design</dd></div>
+  </dl>
+
+  <!-- ========== CONTEXT ========== -->
+  <section id="context">
+    <span class="kicker">Context</span>
+    <h2>Saving is easy. Sorting isn't.</h2>
+    <p>I save pins constantly. But choosing a board mid-scroll is a hassle, so <b>everything lands in one messy pile.</b></p>
+    <figure class="frame"><img src="images/work/braindump/unorganized.jpg" alt="Hundreds of pins piled into one unorganized board" width="1320" height="632" loading="lazy"></figure>
+
+    <p class="label">Key challenges:</p>
+    <div class="cards three">
+      <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Decide on the spot</h3><p>Save asks for a board before you're ready.</p></div>
+      <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".8"/></svg></span><h3>Tiny targets</h3><p>A long, small board list leads to wrong taps.</p></div>
+      <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><h3>Messy boards</h3><p>Pins go to the easiest board, not the right one.</p></div>
+    </div>
+
+    <div class="hmw">
+      <span>How might we…</span>
+      <p>let people capture inspiration <b>without</b> making organizing decisions right away?</p>
+    </div>
+  </section>
+
+  <!-- ========== FINAL DESIGNS ========== -->
+  <section id="final">
+    <div class="feature">
+      <div class="panel"><img src="images/work/braindump/ph-home.jpg" alt="Home feed with the Braindump button holding 5 pins" width="318" height="650" loading="lazy"></div>
+      <div>
+        <span class="kicker">Final designs</span>
+        <h2>Save in One Tap</h2>
+        <p>Tap the Braindump button and keep scrolling. <b>No board to pick,</b> and it sits right under your thumb.</p>
+      </div>
+    </div>
+    <div class="feature flip">
+      <div class="panel"><img src="images/work/braindump/ph-preselect.jpg" alt="Braindump page with Saved today, Saved yesterday and Saved Nov 26 options" width="318" height="652" loading="lazy"></div>
+      <div>
+        <span class="kicker">Final designs</span>
+        <h2>Sort by Session</h2>
+        <p>Labels like <b>“Saved today”</b> group pins by when you saved them, so you remember why.</p>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="panel"><div class="phone"><img src="images/work/braindump/ph-change.jpg" alt="Banner reading 6 Pins moved to Webtoon, with a Change button" width="280" height="545" loading="lazy"></div></div>
+      <div>
+        <span class="kicker">Final designs</span>
+        <h2>Move Many, Fix Fast</h2>
+        <p>Select several pins and move them at once. The <b>Change</b> banner stays until you close it, so a wrong tap is easy to undo.</p>
+      </div>
+    </div>
+    <div class="feature flip">
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/HAWrwz2XHno?rel=0" title="Braindump prototype walkthrough"
+          loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+      </div>
+      <div>
+        <span class="kicker">Final designs</span>
+        <h2>Drag to a Board</h2>
+        <p>Open boards and Braindump on <b>two screens</b> and drag a pin where it belongs, without leaving the page.</p>
+        <p class="note">▶ Watch the prototype</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESEARCH ========== -->
+  <section id="research">
+    <span class="kicker">User research</span>
+    <h2>Talking to Pinners</h2>
+    <p>I interviewed <b>6 people</b>, from occasional users to people on Pinterest every day.</p>
+    <p class="label">What I heard:</p>
+    <div class="chat">
+      <p class="ask">How do you decide where to save a pin?</p>
+      <p class="say"><span class="face">☺</span>“It's so much effort, so I'll just save it to Clothes.”</p>
+      <p class="say"><span class="face">☺</span>“The save screen is so small that I tap the wrong board.”</p>
+      <p class="say"><span class="face">☺</span>“Organizing is a hassle, so I just make a new board.”</p>
+    </div>
+    <p class="label">Key insights:</p>
+    <div class="cards two">
+      <div class="card left"><span class="num">1</span><h3>Easiest, not right</h3><p>People pick whichever board is fastest.</p></div>
+      <div class="card left"><span class="num">2</span><h3>Boards are hard to reach</h3><p>Small targets cause mistakes that are a hassle to fix.</p></div>
+    </div>
+  </section>
+
+  <!-- ========== DESIGN DECISIONS ========== -->
+  <section id="decisions">
+    <span class="kicker">Design decisions</span>
+    <h2>Brainstorming &amp; Sketches</h2>
+    <p class="label">Three ideas I took forward:</p>
+    <div class="stickies">
+      <span style="--n:#ffd6dc;--r:-3deg">One-tap Braindump</span>
+      <span style="--n:#fff;--r:2deg">Sort by session</span>
+      <span style="--n:#ffd6dc;--r:-1deg">Drag to a board</span>
+    </div>
+    <a class="zoom" href="images/work/braindump/sketches.jpg" target="_blank"><figure class="frame"><img src="images/work/braindump/sketches.jpg" alt="Sketches of the three Braindump features" width="903" height="645" loading="lazy"></figure></a>
+
+    <h2 class="sub">Fitting How People Already Pin</h2>
+    <div class="feature text-first">
+      <div><p>People reach Pinterest in different ways, so Braindump lives in <b>three places</b>: the home feed, a pin, and your profile.</p></div>
+      <a class="zoom" href="images/work/braindump/flow-map.jpg" target="_blank"><figure class="frame"><img src="images/work/braindump/flow-map.jpg" alt="Map of where Braindump fits into Pinterest" width="716" height="489" loading="lazy"></figure></a>
+    </div>
+
+    <h2 class="sub">Learning from YouTube</h2>
+    <div class="feature text-first">
+      <div>
+        <ul class="pc">
+          <li class="no">YouTube's Change button is easy to miss</li>
+          <li class="no">It disappears too fast</li>
+          <li class="yes">Mine stays until you close it</li>
+        </ul>
+      </div>
+      <figure class="frame toast"><img src="images/work/braindump/toast.jpg" alt="Banner: 6 Pins moved to Webtoon, with a red Change button" width="905" height="128" loading="lazy"></figure>
+    </div>
+
+    <h2 class="sub">Exploring Flows</h2>
+    <p class="label">Mid-fidelity iterations (click to enlarge):</p>
+    <div class="cards three options">
+      <div>
+        <a class="zoom" href="images/work/braindump/midfi-middle.jpg" target="_blank"><img class="thumb" src="images/work/braindump/midfi-middle.jpg" alt="Save step options" loading="lazy"></a>
+        <h3>Save from a Pin</h3>
+        <ul class="pc"><li class="yes">Builds on the save habit</li><li class="yes">Shows where the pin went</li><li class="no">Two buttons add a choice</li></ul>
+      </div>
+      <div>
+        <a class="zoom" href="images/work/braindump/midfi-flow2.jpg" target="_blank"><img class="thumb" src="images/work/braindump/midfi-flow2.jpg" alt="Move from board page flow" loading="lazy"></a>
+        <h3>Move from Profile</h3>
+        <ul class="pc"><li class="yes">Familiar page</li><li class="yes">“Move” makes the action clear</li><li class="no">People rarely visit their profile</li></ul>
+      </div>
+      <div>
+        <a class="zoom" href="images/work/braindump/midfi-two-screens.jpg" target="_blank"><img class="thumb" src="images/work/braindump/midfi-two-screens.jpg" alt="Two screens drag flow" loading="lazy"></a>
+        <h3>Two Screens ★</h3>
+        <ul class="pc"><li class="yes">Boards and Braindump together</li><li class="yes">Dragging feels natural</li><li class="no">New users may not find it</li></ul>
+      </div>
+    </div>
+    <div class="principles">
+      <div><b>Convenience</b><span>that doesn't drain energy</span></div>
+      <div><b>Guidance</b><span>when someone is stuck</span></div>
+      <div><b>Control</b><span>knowing where pins are</span></div>
+    </div>
+  </section>
+
+  <!-- ========== TESTING ========== -->
+  <section id="testing">
+    <span class="kicker">User testing</span>
+    <h2>What Testing Changed</h2>
+    <div class="cards two">
+      <div class="card left"><span class="num">1</span><h3>Label your defaults</h3><p>An unlabeled pre-selection confused people.</p></div>
+      <div class="card left"><span class="num">2</span><h3>Color guides action</h3><p>People told buttons apart by color.</p></div>
+    </div>
+    <figure class="frame"><img src="images/work/braindump/before-after.jpg" alt="Before and after: dark buttons changed to softer greys with a red Change button" width="1050" height="605" loading="lazy">
+      <figcaption>Before → after: softer greys, with <b>Pinterest red</b> for the key action.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ========== REFLECTIONS ========== -->
+  <section id="reflections">
+    <span class="kicker">Reflections</span>
+    <h2>Look for the Deeper Need</h2>
+    <p>I first thought messy boards meant people needed better organizing tools. The real problem came earlier: <b>the moment of saving.</b></p>
+    <div class="next"><h3>Ask “why” first</h3><p>Find the cause before jumping to a fix.</p></div>
+    <div class="next"><h3>Make defaults clear</h3><p>A helpful default only works when people understand it.</p></div>
+    <div class="next"><h3>Use color with intent</h3><p>Color does more work than I expected.</p></div>
+  </section>
+
+  <a class="done" href="index.html#work" data-back>← Back to my pins</a>
+</main>
+
+<script>
+  // Back buttons: return to the exact spot on the board if you came from there
+  document.querySelectorAll("[data-back]").forEach((a) => a.addEventListener("click", (e) => {
+    if (document.referrer && new URL(document.referrer).pathname.replace(/index\.html$/, "") === location.pathname.replace(/[^/]*$/, "") && history.length > 1) {
+      e.preventDefault();
+      history.back();
+    }
+  }));
+
+  // Red dot on the section you're reading
+  const links = [...document.querySelectorAll(".toc a")];
+  const spy = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      links.forEach((a) => {
+        const on = a.getAttribute("href") === "#" + e.target.id;
+        a.classList.toggle("on", on);
+        if (on) a.parentElement.scrollTo({ left: a.offsetLeft - 16, behavior: "smooth" }); // phones: slide the tab into view
+      });
+    });
+  }, { rootMargin: "-40% 0px -55% 0px" });
+  document.querySelectorAll("main section[id]").forEach((s) => spy.observe(s));
+  links[0].classList.add("on");
+</script>
+</body>
+</html>
